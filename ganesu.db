@@ -1,0 +1,232 @@
+# Build a Professional React Developer Portfolio – Ganesh Petla
+
+Act as a senior React.js developer, UI/UX designer, and frontend architect.
+
+Build a complete, modern, professional, responsive developer portfolio website for **Ganesh Petla**, an aspiring MERN Stack Developer.
+
+## 1. Personal Information
+
+- Name: Ganesh Petla
+- Role: MERN Stack Developer
+- GitHub: https://github.com/ganeshpetla231-source
+- CareerEzi: https://www.careerezi.com/u/ganeshpetla
+- Location: Andhra Pradesh, India
+- Fellowship: AAROHAN AI Fellowship – 2026
+- Languages: English and Telugu
+- Availability: Open to full-time opportunities
+- Education: B.Sc. Biotechnology
+- College: Government Degree College, Narsipatnam
+- University: Andhra University
+- CGPA: 7.35
+
+Use my actual CareerEzi profile and GitHub profile as references. Do not invent personal information, achievements, project statistics, or certifications.
+
+## 2. Technology Stack
+
+Use:
+- React.js
+- Vite
+- JavaScript ES6+
+- HTML5
+- CSS3
+- Framer Motion
+- Lucide React Icons
+- Responsive CSS
+
+Use reusable React components and clean folder architecture.
+
+## 3. Design Requirements
+
+Create a premium professional portfolio with:
+
+- Modern light theme.
+- White and light-blue backgrounds.
+- Navy-blue and royal-blue accent colors.
+- Elegant typography.
+- Smooth scrolling.
+- Professional animations.
+- Interactive hover effects.
+- Beautiful gradients.
+- Subtle shadows.
+- Clean spacing.
+- Fully responsive mobile, tablet, and desktop layouts.
+
+The website should look like a professional software developer portfolio, not a basic student template.
+
+## 4. Profile Section
+
+Use my real profile photograph.
+
+Display:
+- Ganesh Petla
+- MERN Stack Developer
+- Professional introduction.
+- Location.
+- Availability.
+- GitHub profile.
+- LinkedIn profile (use a placeholder until provided).
+- CareerEzi profile.
+
+Add two buttons:
+1. View My Projects
+2. Download Resume
+
+Create a smooth entrance animation.
+
+## 5. About Me
+
+Write a professional introduction explaining:
+- My interest in full-stack web development.
+- My MERN Stack learning journey.
+- My AAROHAN AI Fellowship experience.
+- My interest in developing real-world applications.
+- My communication and problem-solving skills.
+
+## 6. Technical Skills
+
+Display skills in attractive animated cards.
+
+Frontend:
+- HTML5
+- CSS3
+- JavaScript
+- React.js
+
+Backend:
+- Node.js
+- Express.js
+
+Database:
+- MongoDB
+
+Programming:
+- Python
+
+Tools:
+- Git
+- GitHub
+- VS Code
+
+## 7. Projects Section
+
+Create attractive project cards with descriptions, technology tags, screenshots, GitHub links, and live demo links wherever verified.
+
+Include these projects:
+
+1. Aarogya Drishti – AI-Based Oral Cancer Early Detection System.
+2. Contact Book – MERN Stack Contact Management Application.
+3. OMI – Offline Mock Interview Application.
+4. Organic Farming.
+5. Invoice Generator.
+6. ITDA.
+7. MERN-ITDA.
+8. ISRO-1.
+
+Use my GitHub profile to verify repository names and descriptions. Never invent project functionality or working URLs.
+
+Feature Aarogya Drishti and Contact Book prominently.
+
+## 8. Education Section
+
+Display:
+- B.Sc. Biotechnology
+- Government Degree College, Narsipatnam
+- Andhra University
+- CGPA: 7.35
+
+## 9. Certifications
+
+Display:
+- HTML Certification – Fynity Innovations.
+- JavaScript Certification – Fynity Innovations.
+
+Certification date: November 2026.
+
+Add certificate preview functionality when certificate files are provided.
+
+## 10. Additional Sections
+
+Create:
+- Professional experience and fellowship.
+- Achievements (only verified information).
+- Resume section.
+- Contact section.
+- Footer with social media links.
+
+## 11. Contact Section
+
+Create an attractive contact form with:
+- Name
+- Email
+- Subject
+- Message
+- Send Message button.
+
+Implement actual form submission using a suitable backend or email service. Do not show fake success messages.
+
+## 12. Animations
+
+Use Framer Motion for:
+- Hero entrance animation.
+- Scroll reveal effects.
+- Project card animations.
+- Skill card animations.
+- Navigation transitions.
+- Button hover effects.
+- Smooth section transitions.
+
+Respect reduced-motion accessibility preferences.
+
+## 13. Folder Structure
+
+Organize the project professionally:
+
+src/
+  components/
+    Navbar.jsx
+    Hero.jsx
+    About.jsx
+    Skills.jsx
+    Projects.jsx
+    Education.jsx
+    Certifications.jsx
+    Experience.jsx
+    Contact.jsx
+    Footer.jsx
+
+  assets/
+  data/
+  App.jsx
+  main.jsx
+  styles.css
+
+public/
+  profile.jpg
+  resume.pdf
+
+## 14. Performance and Quality
+
+- Mobile-first responsive design.
+- SEO-friendly page title and description.
+- Accessible navigation.
+- Optimized images.
+- Clean reusable components.
+- No console errors.
+- No broken links.
+- No unnecessary dependencies.
+- Proper loading and error states.
+
+## 15. Final Deliverables
+
+Provide:
+1. Complete working React source code.
+2. All required components.
+3. CSS and animation implementation.
+4. Installation instructions.
+5. Local development instructions.
+6. GitHub upload instructions.
+7. Vercel deployment instructions.
+
+Build the entire portfolio step by step. Do not stop after creating the homepage. Make all sections functional and visually consistent.
+
+The final result should be a premium, professional portfolio that I can confidently present to recruiters, companies, and interviewers.

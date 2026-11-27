@@ -1,0 +1,83 @@
+%PDF-1.4
+%Portfolio Resume
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 3867 >>
+stream
+0.075 0.125 0.255 rg 0 620 612 172 re f
+0.204 0.361 0.855 rg 48 616 38 4 re f
+1.000 1.000 1.000 rg BT /F2 27 Tf 48 746 Td (GANESH PETLA) Tj ET
+0.760 0.830 1.000 rg BT /F2 11 Tf 48 719 Td (MERN STACK DEVELOPER) Tj ET
+0.880 0.910 0.970 rg BT /F1 9 Tf 48 698 Td (Andhra Pradesh, India   |   Open to full-time opportunities) Tj ET
+1.000 1.000 1.000 rg BT /F1 8 Tf 48 671 Td (ganeshpetla231@gmail.com   |   github.com/ganeshpetla231-source) Tj ET
+1.000 1.000 1.000 rg BT /F1 8 Tf 48 655 Td (linkedin.com/in/ganesh-petla-564b54433   |   careerezi.com/u/ganeshpetla) Tj ET
+0.150 0.310 0.720 rg BT /F2 9 Tf 48 594 Td (PROFILE) Tj ET
+0.830 0.870 0.940 RG 0.7 w 48 587 m 564 587 l S
+0.100 0.160 0.290 rg BT /F1 9.5 Tf 48 576 Td (Aspiring full-stack developer interested in building responsive, user-friendly web applications.) Tj ET
+0.100 0.160 0.290 rg BT /F1 9.5 Tf 48 561 Td (Learning and working with React, Node.js, Express, MongoDB, JavaScript, and related tools.) Tj ET
+0.150 0.310 0.720 rg BT /F2 9 Tf 48 531 Td (TECHNICAL SKILLS) Tj ET
+0.830 0.870 0.940 RG 0.7 w 48 524 m 564 524 l S
+0.100 0.160 0.290 rg BT /F1 9 Tf 48 513 Td (Frontend: HTML5, CSS3, JavaScript, React.js) Tj ET
+0.100 0.160 0.290 rg BT /F1 9 Tf 48 498 Td (Backend: Node.js, Express.js    |    Database: MongoDB    |    Programming: Python) Tj ET
+0.100 0.160 0.290 rg BT /F1 9 Tf 48 483 Td (Tools: Git, GitHub, VS Code) Tj ET
+0.150 0.310 0.720 rg BT /F2 9 Tf 48 453 Td (SELECTED PROJECTS) Tj ET
+0.830 0.870 0.940 RG 0.7 w 48 446 m 564 446 l S
+0.100 0.160 0.290 rg BT /F2 9 Tf 48 435 Td (Aarogya Drishti) Tj ET
+0.100 0.160 0.290 rg BT /F1 7.5 Tf 48 421 Td (github.com/ganeshpetla231-source/AAROGYA-DRISTI) Tj ET
+0.100 0.160 0.290 rg BT /F2 9 Tf 317 435 Td (Contact Book) Tj ET
+0.100 0.160 0.290 rg BT /F1 7.5 Tf 317 421 Td (github.com/ganeshpetla231-source/contact-book) Tj ET
+0.100 0.160 0.290 rg BT /F2 9 Tf 48 399 Td (TalkReady \(OMI\)) Tj ET
+0.100 0.160 0.290 rg BT /F1 7.5 Tf 48 385 Td (github.com/ganeshpetla231-source/OMI) Tj ET
+0.100 0.160 0.290 rg BT /F2 9 Tf 317 399 Td (Organic Farming) Tj ET
+0.100 0.160 0.290 rg BT /F1 7.3 Tf 317 385 Td (github.com/ganeshpetla231-source/Organic-Farming) Tj ET
+0.100 0.160 0.290 rg BT /F2 9 Tf 48 363 Td (Invoice Generator) Tj ET
+0.100 0.160 0.290 rg BT /F1 7.3 Tf 48 349 Td (github.com/ganeshpetla231-source/Invoice-generator) Tj ET
+0.100 0.160 0.290 rg BT /F2 9 Tf 317 363 Td (ITDA) Tj ET
+0.100 0.160 0.290 rg BT /F1 7.5 Tf 317 349 Td (github.com/ganeshpetla231-source/ITDA) Tj ET
+0.100 0.160 0.290 rg BT /F2 9 Tf 48 327 Td (MERN-ITDA) Tj ET
+0.100 0.160 0.290 rg BT /F1 7.5 Tf 48 313 Td (github.com/ganeshpetla231-source/MERN-ITDA) Tj ET
+0.100 0.160 0.290 rg BT /F2 9 Tf 317 327 Td (ISRO-1) Tj ET
+0.100 0.160 0.290 rg BT /F1 7.5 Tf 317 313 Td (github.com/ganeshpetla231-source/ISRO-1) Tj ET
+0.150 0.310 0.720 rg BT /F2 9 Tf 48 282 Td (EDUCATION) Tj ET
+0.830 0.870 0.940 RG 0.7 w 48 275 m 564 275 l S
+0.100 0.160 0.290 rg BT /F2 10 Tf 48 264 Td (B.Sc. Biotechnology) Tj ET
+0.100 0.160 0.290 rg BT /F1 8.5 Tf 48 248 Td (Government Degree College, Narsipatnam) Tj ET
+0.100 0.160 0.290 rg BT /F1 8.5 Tf 48 233 Td (Andhra University   |   CGPA: 7.35   |   2015-2021) Tj ET
+0.150 0.310 0.720 rg BT /F2 9 Tf 48 204 Td (FELLOWSHIP & CERTIFICATIONS) Tj ET
+0.830 0.870 0.940 RG 0.7 w 48 197 m 564 197 l S
+0.100 0.160 0.290 rg BT /F2 9.5 Tf 48 186 Td (AAROHAN AI Fellowship - 2026) Tj ET
+0.100 0.160 0.290 rg BT /F1 8.5 Tf 48 169 Td (HTML Certification - Fynity Innovations \(November 2026\)) Tj ET
+0.100 0.160 0.290 rg BT /F1 8.5 Tf 48 154 Td (JavaScript Certification - Fynity Innovations \(November 2026\)) Tj ET
+0.150 0.310 0.720 rg BT /F2 9 Tf 48 124 Td (Languages: English and Telugu) Tj ET
+0.830 0.870 0.940 RG 0.7 w 48 105 m 564 105 l S
+0.420 0.480 0.580 rg BT /F1 8 Tf 48 86 Td (Profile details and public repository links are provided for reference.) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000027 00000 n 
+0000000076 00000 n 
+0000000133 00000 n 
+0000000269 00000 n 
+0000000339 00000 n 
+0000000414 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+4333
+%%EOF

@@ -1,0 +1,41 @@
+GANESH PETLA
+MERN Stack Developer
+Andhra Pradesh, India
+
+CONTACT
+Email: ganeshpetla231@gmail.com
+GitHub: https://github.com/ganeshpetla231-source
+LinkedIn: https://www.linkedin.com/in/ganesh-petla-564b54433/
+CareerEzi: https://www.careerezi.com/u/ganeshpetla
+
+PROFILE
+Aspiring MERN Stack Developer interested in building responsive, user-friendly web applications. Learning and working with HTML, CSS, JavaScript, React.js, Node.js, Express.js, and MongoDB. AAROHAN AI Fellowship participant (2026). Open to full-time opportunities.
+
+TECHNICAL SKILLS
+Frontend: HTML5, CSS3, JavaScript, React.js
+Backend: Node.js, Express.js
+Database: MongoDB
+Programming: Python
+Tools: Git, GitHub, VS Code
+
+PROJECTS
+Aarogya Drishti — https://github.com/ganeshpetla231-source/AAROGYA-DRISTI
+Contact Book — https://github.com/ganeshpetla231-source/contact-book
+TalkReady / OMI — https://github.com/ganeshpetla231-source/OMI
+Organic Farming — https://github.com/ganeshpetla231-source/Organic-Farming
+Invoice Generator — https://github.com/ganeshpetla231-source/Invoice-generator
+ITDA — https://github.com/ganeshpetla231-source/ITDA
+MERN-ITDA — https://github.com/ganeshpetla231-source/MERN-ITDA
+ISRO-1 — https://github.com/ganeshpetla231-source/ISRO-1
+
+EDUCATION
+B.Sc. Biotechnology
+Government Degree College, Narsipatnam
+Andhra University
+CGPA: 7.35
+
+FELLOWSHIP
+AAROHAN AI Fellowship — 2026
+
+LANGUAGES
+English and Telugu
